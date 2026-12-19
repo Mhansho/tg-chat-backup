@@ -1,0 +1,7 @@
+services:
+  backup:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./backup.db:/app/backup.db

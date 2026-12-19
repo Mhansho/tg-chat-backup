@@ -1,0 +1,7 @@
+.env
+*.session
+*.session-journal
+backup.db
+__pycache__/
+.venv/
+.pytest_cache/
